@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "C:\\Users\\rebac\\source\\repos\\CloudCatholic\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{17DCB2EC-B0A3-4098-85CF-D4F620FB88BB}|CloudCatholic\\CloudCatholic.csproj|c:\\users\\rebac\\source\\repos\\cloudcatholic\\cloudcatholic\\views\\home\\books.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{17DCB2EC-B0A3-4098-85CF-D4F620FB88BB}|CloudCatholic\\CloudCatholic.csproj|solutionrelative:cloudcatholic\\views\\home\\books.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{17DCB2EC-B0A3-4098-85CF-D4F620FB88BB}|CloudCatholic\\CloudCatholic.csproj|c:\\users\\rebac\\source\\repos\\cloudcatholic\\cloudcatholic\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{17DCB2EC-B0A3-4098-85CF-D4F620FB88BB}|CloudCatholic\\CloudCatholic.csproj|solutionrelative:cloudcatholic\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
@@ -19,6 +23,19 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "Books.cshtml",
+              "DocumentMoniker": "C:\\Users\\rebac\\source\\repos\\CloudCatholic\\CloudCatholic\\Views\\Home\\Books.cshtml",
+              "RelativeDocumentMoniker": "CloudCatholic\\Views\\Home\\Books.cshtml",
+              "ToolTip": "C:\\Users\\rebac\\source\\repos\\CloudCatholic\\CloudCatholic\\Views\\Home\\Books.cshtml",
+              "RelativeToolTip": "CloudCatholic\\Views\\Home\\Books.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-06T04:37:45.655Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\rebac\\source\\repos\\CloudCatholic\\CloudCatholic\\Program.cs",
               "RelativeDocumentMoniker": "CloudCatholic\\Program.cs",
@@ -28,10 +45,6 @@
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-06T04:10:53.808Z",
               "EditorCaption": ""
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
             }
           ]
         }
