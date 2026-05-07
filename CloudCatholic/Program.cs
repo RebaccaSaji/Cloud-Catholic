@@ -1,5 +1,13 @@
+using CloudCatholic.Models;
+using Microsoft.EntityFrameworkCore;
+
 var builder = WebApplication.CreateBuilder(args);
 
+// Connecting database using DbContext after scaffolding - it reads and registers CloudCatholicContext
+builder.Services.AddDbContext<CloudCatholicContext>(options =>
+    options.UseSqlServer(
+        builder.Configuration.GetConnectionString("DefaultConnection")
+    ));
 
 // Add services to the container.
 builder.Services.AddControllersWithViews();

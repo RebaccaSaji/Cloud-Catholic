@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CloudCatholic")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b68d861fbae1783b1140946001b8f7172cccb146")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c001bdfdce250c208755738dc1d8e348dc3fc7ea")]
 [assembly: System.Reflection.AssemblyProductAttribute("CloudCatholic")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CloudCatholic")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

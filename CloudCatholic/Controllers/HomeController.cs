@@ -1,6 +1,7 @@
 using System.Diagnostics;
 using CloudCatholic.Models;
 using Microsoft.AspNetCore.Mvc;
+using Microsoft.EntityFrameworkCore;
 
 namespace CloudCatholic.Controllers
 {
@@ -8,9 +9,14 @@ namespace CloudCatholic.Controllers
     {
         private readonly ILogger<HomeController> _logger;
 
-        public HomeController(ILogger<HomeController> logger)
+        // Adding CloudCatholicContext
+        private readonly CloudCatholicContext _context;
+
+        // Updated the HomeController to include CloudCatholicContext
+        public HomeController(ILogger<HomeController> logger, CloudCatholicContext context)
         {
             _logger = logger;
+            _context = context;
         }
 
         public IActionResult Index()
@@ -18,14 +24,22 @@ namespace CloudCatholic.Controllers
             return View();
         }
 
-        public IActionResult Magazines()
+        // Updated the IActionResult method for the magazines
+        public async Task<IActionResult> Magazines()
         {
-            return View();
+            var magazines = await _context.Products
+                .Where(p => p.CategoryId >= 1 && p.CategoryId <= 4 && p.IsActive == true)
+                .ToListAsync();
+            return View(magazines);
         }
 
-        public IActionResult Books()
+        // Updated the IActionResult method for the books
+        public async Task<IActionResult> Books()
         {
-            return View();
+            var books = await _context.Products
+                .Where(p => p.CategoryId == 5 && p.IsActive == true)
+                .ToListAsync();
+            return View(books);
         }
 
         public IActionResult Account()

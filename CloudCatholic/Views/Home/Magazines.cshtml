@@ -1,7 +1,52 @@
-﻿
+﻿@model IEnumerable<CloudCatholic.Models.Product>
+
 @{
     ViewData["Title"] = "Magazines";
 }
 
 <h1>Magazines</h1>
-<p>This page will have the Magazine results here!</p>
+<p>This page will have Magazine results here!</p>
+
+<div class="row">
+    @foreach (var item in Model)
+    {
+        <div class="col-md-4 mb-4">
+            <div class="card h-100">
+
+                @if (!string.IsNullOrEmpty(item.CoverImage))
+                {
+                    <img src="@item.CoverImage" class="card-img-top" alt="@item.ProductName" />
+                }
+                else
+                {
+                    <img src="/images/placeholder.jpg" class="card-img-top" alt="No Image" />
+                }
+
+                <div class="card-body">
+                    <span class="badge bg-secondary mb-2">@item.CategoryId</span>
+                    <h5 class="card-title">@item.ProductName</h5>
+                    <p class="card-text text-muted">Issue #@item.IssueNumber</p>
+                    <p class="card-text">@item.Description</p>
+                    <p class="card-text">
+                        <strong>Digital Price: </strong>$@item.DigitalPrice.ToString("F2")
+                    </p>
+                    <p class="card-text">
+                        <small class="text-muted">In Stock: @item.StockQuanity</small>
+                    </p>
+                </div>
+
+                <div class="card-footer">
+                    <a href="#" class="btn btn-primary w-100">Buy Now</a>
+                </div>
+
+            </div>
+        </div>
+    }
+</div>
+
+@if (!Model.Any())
+{
+    <div class="alert alert-info">
+        No magazines available at the moment. Check back soon!
+    </div>
+}
